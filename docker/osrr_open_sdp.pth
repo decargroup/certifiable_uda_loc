@@ -1,0 +1,1 @@
+import os; os.environ.get("OSRR_OPEN_SDP") == "1" and __import__("open_sdp").register_hook()
